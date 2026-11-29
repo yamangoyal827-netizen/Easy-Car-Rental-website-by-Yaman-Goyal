@@ -1,3 +1,4 @@
+// car rental website
 const KEY = "easyrentdata2";
 const saved = JSON.parse(localStorage.getItem(KEY)) || {};
 
